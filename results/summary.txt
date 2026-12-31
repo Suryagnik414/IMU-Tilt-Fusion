@@ -1,0 +1,1 @@
+RMS error was 0.16 degrees with gating, 2.93 without it and 9.35 for gyro integration. The estimated final bias was 0.809 deg/s. The gate rejected 100 updates.
